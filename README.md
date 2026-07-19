@@ -1,7 +1,11 @@
 <div align="center">
   
 ## Hi there, I'm Ahmad 👋
-### Software Engineer | React • React Native • TypeScript • Java • AWS
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&center=true&width=600&lines=Software+Engineer;TypeScript+Enthusiast;Java+Spring+Boot+Developer;Building+Cool+Things"/>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,java,spring,aws,docker,postgres,git,github,vscode" />
+</p>
 
 ## 🛠️ Tech Stack
 ### Languages
