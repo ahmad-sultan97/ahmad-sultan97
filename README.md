@@ -1,10 +1,11 @@
 <div align="center">
   
 ## Hi there, I'm Ahmad 👋
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&center=true&width=600&lines=Software+Engineer;TypeScript+Enthusiast;Java+Spring+Boot+Developer;Building+Cool+Things"/>
+Software Engineer @ n\a | Full-Stack Developer | Mobile Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&center=true&width=600&lines=Software+Engineer;TypeScript+Enthusiast;Java+Spring+Boot+Developer;React+Native+Expo+Developer;Building+Cool+Things"/>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,java,spring,aws,docker,postgres,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,java,spring,postgres,docker,aws" />
 </p>
 
 ## 🛠️ Tech Stack
@@ -38,7 +39,7 @@
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
-### Could & DevOps
+### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -50,9 +51,8 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ## 🤝 Let's Connect
-💼 LinkedIn - [Ahmad Amen Sultan](https://www.linkedin.com/in/ahmad-amen-sultan/)
-📫 Email - ahmad1997sultan@gmail.com
-
+💼 LinkedIn: [Ahmad Amen Sultan](https://www.linkedin.com/in/ahmad-amen-sultan/)
+📫 Email: ahmad1997sultan@gmail.com
 
 ### Thanks for stopping by 👋
 
